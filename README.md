@@ -472,3 +472,5 @@ A non-exhaustive overview of core technologies leveraged in production environme
   <img src="https://www.tech-stack-icons.com/api/readme/icon/ruby?variant=light" width="24" height="24" alt="Ruby" title="Ruby">
 </picture>
 </p>
+
+Linux Host [Protection Stack](https://github.com/ncklinux/ProtectionStack))
