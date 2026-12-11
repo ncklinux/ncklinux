@@ -473,4 +473,4 @@ A non-exhaustive overview of core technologies leveraged in production environme
 </picture>
 </p>
 
-Linux Host [Protection Stack](https://github.com/ncklinux/ProtectionStack))
+**Latest Project:** Linux Host [Protection Stack](https://github.com/ncklinux/ProtectionStack)
