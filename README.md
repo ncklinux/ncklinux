@@ -473,4 +473,4 @@ A non-exhaustive overview of core technologies leveraged in production environme
 </picture>
 </p>
 
-**Hot Guide :fire:** Linux Host [Protection Stack](https://github.com/ncklinux/ProtectionStack)
+**Hot :fire:** Linux Host [Protection Stack](https://github.com/ncklinux/ProtectionStack)
